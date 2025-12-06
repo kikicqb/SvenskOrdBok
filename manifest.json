@@ -1,0 +1,23 @@
+{
+  "short_name": "SvenskOrdbok",
+  "name": "SvenskOrdbok Pro 瑞典语词典",
+  "description": "智能瑞典语词典与翻译助手",
+  "icons": [
+    {
+      "src": "https://api.iconify.design/twemoji:flag-sweden.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://api.iconify.design/twemoji:flag-sweden.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#2563eb",
+  "background_color": "#f3f4f6"
+}
